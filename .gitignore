@@ -1,0 +1,52 @@
+# Unreal Engine folders to ignore
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+
+# Ignore Visual Studio / IDE files
+*.suo
+*.user
+*.userprefs
+*.sln
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.pdb
+*.obj
+*.cache
+
+# Ignore Unreal Build / Live Coding artifacts
+*.dll
+*.dll.db
+*.generated.*
+LiveCoding.json
+
+# Ignore CMake auto-generated files
+CMakeCache.txt
+CMakeFiles/
+
+# Ignore OS junk files
+.DS_Store
+Thumbs.db
+
+# IMPORTANT: DO NOT IGNORE Content/
+# We keep all game assets (maps, textures, meshes)
+!Content/
+!Config/
+!Source/
+!Plugins/
+!.uproject
+
+# Ignore config files that shouldn't be shared
+
+Config/DefaultEditor.ini
+Config/DefaultEditorPerProjectUserSettings.ini
+
+# Optional: Ignore autosaves & backups
+Saved/Autosaves/
+Saved/Backup/
+Saved/Logs/
+Saved/StagedBuilds/
